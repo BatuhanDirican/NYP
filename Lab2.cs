@@ -338,4 +338,4 @@ class Program
         ayarlanabilir.Ayarla(deger);
     }
 }
-
+// commit'i güncellemek için yorum satırı eklendi. 
