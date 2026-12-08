@@ -32,6 +32,6 @@ CihazYoneticisi servisi kendi içinde new ile oluştursaydı yine KonsolBildirim
 
 - Single Responsibility: Her sınıfın tek işi var. Program menüyü, CihazYoneticisi cihaz işlemlerini, KonsolBildirimServisi bildirimi yönetiyor. Lamba, Klima ve GuvenlikSistemi de bildirim göndermiyor, sadece kendi durumlarını tutuyor.
 - Open/Closed: Yeni bir bildirim yöntemi eklemek için IBildirimServisi'ni kullanan yeni bir sınıf yazmak yetiyor, eski koda dokunmak gerekmiyor.
-- Liskov Substitution: Lamba, Klima ve GuvenlikSistemi, Cihaz yerine kullanılabiliyor. Hepsi tek bir "List<Cihaz>" içinde duruyor.
+- Liskov Substitution: Lamba, Klima ve GuvenlikSistemi, Cihaz yerine kullanılabiliyor. Hepsi tek bir "List'Cihaz'" içinde duruyor.
 - Interface Segregation: Ayarlama ayrı bir IAyarlanabilir interface'inde, böylece güvenlik sistemi kullanmadığı bir Ayarla metodunu yazmak zorunda kalmıyor.
 - Dependency Inversion: CihazYoneticisi KonsolBildirimServisi'ne değil IBildirimServisi'ne bağlı, servis de dışarıdan veriliyor.
