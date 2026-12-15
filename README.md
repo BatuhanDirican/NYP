@@ -77,3 +77,29 @@ dotnet run Lab4.cs
 ```
 
 Sonra menüden yapmak istediğimiz işlemin numarasını giriyoruz. islem_gecmisi.txt dosyası ilk işlemde aynı klasörde kendisi oluşuyor.
+
+**Final kontrolü**
+
+1. Lambayı açıp parlaklığını %70 yaptık.
+<img width="800" height="914" alt="1-lamba-70" src="https://github.com/user-attachments/assets/b33f6642-a92c-4c15-b6ce-0d7da8ca909f" />
+
+2. Klimayı açıp sıcaklığını 22 derece yaptık.
+<img width="800" height="816" alt="2-klima-22" src="https://github.com/user-attachments/assets/03f63c0c-e473-471d-adbf-4001ede8b051" />
+
+3. Klimaya 35 girmeyi denedik, kabul etmedi ve 22 derecede kaldı.
+<img width="800" height="1122" alt="3-klima-35-olmadi" src="https://github.com/user-attachments/assets/beaf2545-53e3-4bbb-aab7-a7c84bee9a26" />
+
+4. Lambayı kapatıp tekrar açtık, parlaklık %70 kaldı.
+<img width="800" height="1152" alt="4-lamba-kapat-ac" src="https://github.com/user-attachments/assets/5caa76eb-a93d-4b91-8a41-7c256b11765b" />
+
+5. Evden Çıkış senaryosunu çalıştırdık.
+<img width="800" height="566" alt="5-evden-cikis" src="https://github.com/user-attachments/assets/7ef718b3-3fcd-419c-880a-3647defb2233" />
+
+6. Lamba ve klima kapandı, güvenlik sistemi açıldı.
+<img width="800" height="600" alt="6-cihaz-durumlari" src="https://github.com/user-attachments/assets/373dcbc9-5477-4344-adba-b66f5ca8f6b4" />
+
+7. İşlem geçmişine baktık.
+<img width="800" height="396" alt="7-islem-gecmisi" src="https://github.com/user-attachments/assets/b93b0fc5-c20d-408b-a6b1-0496febed210" />
+
+8. Programı kapatıp tekrar açtık, eski kayıtlar duruyor.
+<img width="800" height="934" alt="8-yeniden-acinca" src="https://github.com/user-attachments/assets/5d2f71ed-a064-41bc-a05c-d54c058893e6" />
